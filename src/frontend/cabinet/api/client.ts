@@ -195,6 +195,7 @@ export const issueDeviceClaim = (token: string | null): Promise<{ token: string;
 export const rotateAccess = (): Promise<Access> =>
 	request('/access/rotate', AccessSchema, {
 		method: 'POST',
+		body: { operationId: crypto.randomUUID() },
 	})
 
 /** Плитки главной: расход, устройства и приглашённые одним запросом. */
