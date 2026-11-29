@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.7.1](https://github.com/aleshavpnov/web/compare/v4.7.0...v4.7.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **cabinet:** send an operation ID when rotating access ([#51](https://github.com/aleshavpnov/web/issues/51)) ([a3d53f4](https://github.com/aleshavpnov/web/commit/a3d53f483d71dc60d00fc895aae18be8c1167bfb))
+
 ## [4.7.0](https://github.com/aleshavpnov/web/compare/v4.6.0...v4.7.0) (2026-11-22)
 
 
