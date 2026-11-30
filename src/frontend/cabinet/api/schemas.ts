@@ -53,7 +53,6 @@ export const AccessSchema = z.object({
 	subscriptionUrl: z.string(),
 	subscriptionUrlBackup: z.string().nullable(),
 	vlessUrl: z.string(),
-	canUseRouter: z.boolean(),
 	/** Чем человек забирает подписку — по нему выставляется тогглер приложения. */
 	app: z.enum(['happ', 'incy', 'aleshavpnov']).nullable(),
 })
