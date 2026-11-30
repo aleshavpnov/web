@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.7.2](https://github.com/aleshavpnov/web/compare/v4.7.1...v4.7.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **cabinet:** remove Keenetic router setup ([#53](https://github.com/aleshavpnov/web/issues/53)) ([1ff4a87](https://github.com/aleshavpnov/web/commit/1ff4a873968af366cf3186cdf5687a12b2e5b1bd))
+
 ## [4.7.1](https://github.com/aleshavpnov/web/compare/v4.7.0...v4.7.1) (2026-11-29)
 
 
