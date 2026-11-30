@@ -32,7 +32,6 @@
 	import PlatformDialog from '#frontend/components/connect/platform-dialog.svelte'
 
 	import RefreshCard from './connect/refresh-card.svelte'
-	import RouterCard from './connect/router-card.svelte'
 	import SubscriptionLink from './connect/subscription-link.svelte'
 
 	/**
@@ -156,8 +155,6 @@
 			<!-- Без диплинка карточка стоит после установки: сначала подключиться, потом
 			     обновляться. Дубля нет — сверху она появляется только в фокус-режиме. -->
 			{#if !focusRefresh}<RefreshCard client={cfg} focus={false} />{/if}
-
-			{#if access.canUseRouter}<RouterCard />{/if}
 
 			<p class="connect__footnote"><Download size={14} />Ссылка одна на все ваши устройства</p>
 

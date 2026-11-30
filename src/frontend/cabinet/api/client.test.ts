@@ -9,7 +9,6 @@ test('отправляет UUID при отключении всех устро�
 		subscriptionUrl: 'https://example.com/s/new',
 		subscriptionUrlBackup: null,
 		vlessUrl: 'vless://new',
-		canUseRouter: false,
 		app: null,
 	}
 	const payload = z.object({ operationId: z.string().uuid() })

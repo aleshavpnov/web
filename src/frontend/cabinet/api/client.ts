@@ -212,10 +212,3 @@ export const setSetting = (key: SettingKey, on: boolean): Promise<Settings> =>
 
 /** Включает режим переписки в боте; дальше диалог идёт в чате, кабинет закрывается. */
 export const openSupport = (): Promise<BotHandoff> => request('/support/open', BotHandoffSchema, { method: 'POST' })
-
-/**
- * Просит бота прислать `keenetic.conf` документом в чат. Самим файлом ответ не приходит:
- * скачать его из вебвью Mini App всё равно нельзя (см. RouterCard).
- */
-export const sendKeeneticConf = (): Promise<BotHandoff> =>
-	request('/keenetic/config', BotHandoffSchema, { method: 'POST' })
